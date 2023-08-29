@@ -1,7 +1,7 @@
 Ku Polls Project documents.
 
-*[[Vision Statement]]
-*[[Requirements]]
-*[[Development Plan]]
+* [[Vision Statement]]
+* [[Requirements]]
+* [[Development Plan]]
 
 
