@@ -25,5 +25,5 @@ These both have limitations or unwanted features.
 
 * Google Forms is clumsy and a returning visitor cannot see his previously submitted choices, but he can submit new choices if the form settings are set to allow it. Google Forms do not have a setting for automatic start and end dates; the form creator must manually enable/disable responses.
 
-SurveyMonkey has limits on free forms, including a limit of 10 questions and limit on number of responses.
+* SurveyMonkey has limits on free forms, including a limit of 10 questions and limit on number of responses.
 
