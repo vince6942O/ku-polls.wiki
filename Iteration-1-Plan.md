@@ -15,4 +15,4 @@ Develop a functional web app that presents poll questions and enables visitors t
 2. The application should accurately present the total number of votes for each choice in a poll. The voting outcomes must persist even when the app is restarted.
 
 ## Tasks
-All tasks were documented on the [Project Board for Iteration 1](https://github.com/users/21Gxme/projects/3).
+All tasks were documented on the [Project Board for Iteration 1](https://github.com/users/vincecarter420/projects/2).
