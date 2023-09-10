@@ -15,5 +15,5 @@ The objective of this iteration is to add an end date to polls, improve the navi
 4. Implement the automatic test on Github
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/vincecarter420/projects/1/views/3)
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/vincecarter420/projects/2/views/5)
 
