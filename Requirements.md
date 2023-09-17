@@ -6,3 +6,7 @@
 6. Admin can implement and modify the end date of each poll.
 7. Admin can configure the variable in server.
 8. Clients experience the improved navigation.
+9. Users must authenticate to vote or change their votes.
+10. Authenticated users can only submit one vote per poll.
+11. Allow users to change their votes during the voting period, replacing their old votes.
+12. Display the user's previous choice for revisited polls.
