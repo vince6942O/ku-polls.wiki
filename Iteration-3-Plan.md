@@ -17,5 +17,5 @@ The goal is to enhance the voting system of our web application to provide authe
 4. Show previous choices for revisited polls.
 
 ## Task
-
+All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/vincecarter420/projects/2/views/7).
 
