@@ -68,3 +68,4 @@ The objective of this iteration is to produce a good quality app that others can
 * Milestone: Consider separating data fixtures into appropriate files for questions, choices, and votes.
 
 ## Tasks
+All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/vincecarter420/projects/2/views/8).
