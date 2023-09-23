@@ -27,11 +27,11 @@ The objective of this iteration is to produce a good quality app that others can
 6.Create a Release on GitHub:
     * Feature: Push the code to GitHub and create a v1.0.0 Release.
     * Feature: Include a descriptive comment about what features are included or not implemented in this release.
-* Feature: Provide information on how users can report issues.
-* Feature: Use Semantic Versioning for version numbering and tagging.
+    * Feature: Provide information on how users can report issues.
+    * Feature: Use Semantic Versioning for version numbering and tagging.
 6. Data Fixtures:
-* Feature: Utilize dumpdata to create data fixtures for the app's tables.
-* Feature: Consider separating data fixtures into one file for questions and choices and another for votes to allow for easy customization during installation.
+    * Feature: Utilize dumpdata to create data fixtures for the app's tables.
+    * Feature: Consider separating data fixtures into one file for questions and choices and another for votes to allow for easy customization during installation.
 
 ## Milestones
 1. List All Published Polls Implemented:
